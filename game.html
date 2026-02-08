@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft 社区版 - 游戏</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- 弹窗：通往中国版 -->
+    <div id="china-modal" class="modal">
+      <div class="modal-content">
+        <h2>前往 Minecraft 中国版</h2>
+        <p>你想访问 Minecraft 中国版官网吗？</p>
+        <div class="modal-buttons">
+          <button id="china-yes">是</button>
+          <button id="china-no">否</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 弹窗：通往官方版 -->
+    <div id="official-modal" class="modal">
+      <div class="modal-content">
+        <h2>前往 Minecraft 官方版</h2>
+        <p>你想访问 Minecraft 官方版官网吗？</p>
+        <div class="modal-buttons">
+          <button id="official-yes">是</button>
+          <button id="official-no">否</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+      <div class="navbar-container">
+        <a href="index.html" class="logo">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20logo%20green%20and%20black%20pixel%20style&image_size=square" alt="Minecraft 社区版" />
+        </a>
+        <div class="nav-links">
+          <a href="index.html">主页</a>
+          <a href="game.html">游戏</a>
+          <a href="store.html">商城</a>
+          <a href="community.html">社区</a>
+          <a href="about.html">关于</a>
+        </div>
+        <div class="social-links">
+          <a href="https://discord.gg/K26CNDdJ9" target="_blank" class="social-link discord">Discord</a>
+          <a href="https://m.youtube.com/feed/library" target="_blank" class="social-link youtube">YouTube</a>
+          <a href="https://space.bilibili.com/3494373375347371?spm_id_from=333.1007.0.0" target="_blank" class="social-link bilibili">Bilibili</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 游戏页面内容 -->
+    <section class="game-header">
+      <div class="game-header-content">
+        <h1>探索 Minecraft 游戏</h1>
+        <p>选择适合你的游戏版本，开始你的冒险之旅</p>
+      </div>
+      <div class="game-header-background">
+        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20game%20header%20blocky%20landscape%20with%20mountains%20and%20trees&image_size=landscape_16_9" alt="Minecraft 游戏" />
+      </div>
+    </section>
+
+    <!-- 游戏版本详细信息 -->
+    <section class="game-versions">
+      <div class="container">
+        <h2>游戏版本</h2>
+        
+        <!-- Java 版 -->
+        <div class="game-version-detail">
+          <div class="game-version-image">
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20Java%20Edition%20logo%20pixel%20style&image_size=square" alt="Java 版" />
+          </div>
+          <div class="game-version-info">
+            <h3>Java 版</h3>
+            <p>Minecraft Java 版是最原始、功能最丰富的版本，专为 PC 玩家设计。它支持模组、自定义服务器和丰富的社区内容。</p>
+            <ul>
+              <li>完全支持模组和插件</li>
+              <li>丰富的社区服务器</li>
+              <li>定期更新新内容</li>
+              <li>支持 Windows、macOS 和 Linux</li>
+            </ul>
+            <a href="#" class="btn-primary">获取 Java 版</a>
+          </div>
+        </div>
+
+        <!-- 基岩版 -->
+        <div class="game-version-detail">
+          <div class="game-version-image">
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20Bedrock%20Edition%20logo%20pixel%20style&image_size=square" alt="基岩版" />
+          </div>
+          <div class="game-version-info">
+            <h3>基岩版</h3>
+            <p>Minecraft 基岩版让你可以在各种设备上游玩，支持跨平台游戏，随时随地与朋友一起冒险。</p>
+            <ul>
+              <li>跨平台游玩</li>
+              <li>支持移动设备、主机和 PC</li>
+              <li>市场内容</li>
+              <li>触屏控制</li>
+            </ul>
+            <a href="#" class="btn-primary">获取基岩版</a>
+          </div>
+        </div>
+
+        <!-- 教育版 -->
+        <div class="game-version-detail">
+          <div class="game-version-image">
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20Education%20Edition%20logo%20pixel%20style&image_size=square" alt="教育版" />
+          </div>
+          <div class="game-version-info">
+            <h3>教育版</h3>
+            <p>Minecraft 教育版专为学校和教育机构设计，提供安全的学习环境和教育工具。</p>
+            <ul>
+              <li>专为教育设计</li>
+              <li>安全的学习环境</li>
+              <li>教育工具和资源</li>
+              <li>教师控制面板</li>
+            </ul>
+            <a href="#" class="btn-primary">了解教育版</a>
+          </div>
+        </div>
+
+        <!-- 地下城 -->
+        <div class="game-version-detail">
+          <div class="game-version-image">
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20Dungeons%20logo%20pixel%20style&image_size=square" alt="地下城" />
+          </div>
+          <div class="game-version-info">
+            <h3>地下城</h3>
+            <p>Minecraft 地下城是一款以经典地牢爬虫为灵感来源的动作冒险游戏，支持多人合作。</p>
+            <ul>
+              <li>动作冒险游戏</li>
+              <li>支持多人合作</li>
+              <li>丰富的战利品系统</li>
+              <li>各种难度级别</li>
+            </ul>
+            <a href="#" class="btn-primary">了解地下城</a>
+          </div>
+        </div>
+
+        <!-- 传奇 -->
+        <div class="game-version-detail">
+          <div class="game-version-image">
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Minecraft%20Legends%20logo%20pixel%20style&image_size=square" alt="传奇" />
+          </div>
+          <div class="game-version-info">
+            <h3>传奇</h3>
+            <p>Minecraft 传奇是一款动作策略游戏，你将率领盟友加入英雄级战斗，保卫主世界。</p>
+            <ul>
+              <li>动作策略游戏</li>
+              <li>率领盟友战斗</li>
+              <li>建造防御工事</li>
+              <li>探索开放世界</li>
+            </ul>
+            <a href="#" class="btn-primary">了解传奇</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 系统要求 -->
+    <section class="system-requirements">
+      <div class="container">
+        <h2>系统要求</h2>
+        <div class="system-req-grid">
+          <div class="system-req-card">
+            <h3>Java 版最低要求</h3>
+            <ul>
+              <li>操作系统：Windows 7 或更高版本，macOS 10.12 或更高版本，Linux</li>
+              <li>处理器：Intel Core i3-3210 3.2 GHz / AMD A8-7600 APU 3.1 GHz 或同等性能处理器</li>
+              <li>内存：4 GB RAM</li>
+              <li>图形卡：集成显卡，至少 1536 MB 显存</li>
+              <li>存储空间：至少 1 GB 可用空间</li>
+            </ul>
+          </div>
+          <div class="system-req-card">
+            <h3>Java 版推荐要求</h3>
+            <ul>
+              <li>操作系统：Windows 10 或更高版本，macOS 10.14 或更高版本，Linux</li>
+              <li>处理器：Intel Core i5-4690 3.5 GHz / AMD A10-7800 APU 3.5 GHz 或同等性能处理器</li>
+              <li>内存：8 GB RAM</li>
+              <li>图形卡：NVIDIA GeForce 700 系列 / AMD Radeon Rx 200 系列或同等性能显卡</li>
+              <li>存储空间：至少 4 GB 可用空间</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>游戏</h3>
+            <ul>
+              <li><a href="game.html#java">Java 版</a></li>
+              <li><a href="game.html#bedrock">基岩版</a></li>
+              <li><a href="game.html#education">教育版</a></li>
+              <li><a href="game.html#dungeons">地下城</a></li>
+              <li><a href="game.html#legends">传奇</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>资源</h3>
+            <ul>
+              <li><a href="#">帮助中心</a></li>
+              <li><a href="#">社区指南</a></li>
+              <li><a href="#">开发者资源</a></li>
+              <li><a href="#">服务器</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>公司</h3>
+            <ul>
+              <li><a href="about.html">关于我们</a></li>
+              <li><a href="#">工作机会</a></li>
+              <li><a href="#">新闻</a></li>
+              <li><a href="#">联系我们</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>法律</h3>
+            <ul>
+              <li><a href="#">服务条款</a></li>
+              <li><a href="#">隐私政策</a></li>
+              <li><a href="#">Cookie 设置</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Minecraft 社区版. 保留所有权利.</p>
+          <p><a href="https://ourcraft-ce.xyz">ourcraft-ce.xyz</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
